@@ -1,4 +1,4 @@
-Different hardware configurations lead to different complications. The following hardware chart provides a complete overview of Mac system configurations and their expected compatibility. Be sure to look over your specific configuration to ensure there aren't any significant problems. If you are having trouble with terminology, first check out the nifty glossary.
+Different hardware configurations lead to different complications. The following hardware chart provides a complete overview of Mac system configurations and their expected compatibility. Be sure to look over your specific configuration to ensure there aren't any significant problems. If you are having trouble with terminology, first check out the nifty [glossary](/wiki/Glossary).
 
 | Integrated GPU | Discrete GPU | External GPU | Dependency | Complications |
 | :------------: | :----------: | :----------: | :--------: | :------------ |
