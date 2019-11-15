@@ -2,7 +2,7 @@
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
-## Step 1: Disable System Integrity Protection
+## Step 1A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
 1. Power off your Mac.
 2. Power on your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
@@ -15,6 +15,10 @@ Before doing anything with the script, we need to prepare your Mac for system mo
 6. Reboot the system normally.
 
 SIP is now disabled, and we are ready to install the script.
+
+## Step 1B: Disabling Secure Boot
+This step is only applicable if your Mac has the **T2** chip.
+Todo.
 
 ## Step 2: Installing PurgeWrangler
 Now that you are back into macOS, we can proceed to install **PurgeWrangler**. To do this, launch **Terminal**. You can search for it in Spotlight, or find it in **/Applications/Utilities/**. Then copy-paste the following command:
