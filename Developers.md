@@ -17,7 +17,7 @@ Always know that unreleased builds of the script can potentially cause problems 
 ### Script Options
 There are convenient command-line arguments for the script that advanced users may prefer using, enumerated in the following table.
 
-| Menu | CLI Arg | Description |
+| Menu | Argument | Description |
 | :------: | :--: | :---------- |
 | Setup eGPU | `-a` | Automatically set up eGPU based on your system configuration and external GPU. |
 | Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. This is the *recommended* uninstallation mechanism. |
