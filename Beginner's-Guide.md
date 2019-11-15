@@ -12,7 +12,7 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil disable
    ```
-6. Reboot the system normally.
+6. If you have a Mac with the **T2** chip, skip to [Step 1B](./Beginner's-Guide#Step-1B). Otherwise reboot the system normally.
 
 SIP is now disabled, and we are ready to install the script.
 
