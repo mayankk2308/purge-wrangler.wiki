@@ -20,7 +20,7 @@ There are convenient command-line arguments for the script that advanced users m
 | Menu | Argument | Description |
 | :------: | :--: | :---------- |
 | Setup eGPU | `-a` | Automatically set up eGPU based on your system configuration and external GPU. |
-| Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. This is the *recommended* uninstallation mechanism. |
+| Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. |
 | System Status | `-s` | Shows the current status of some of the components of the system and any modifications made using the script. |
 
 Running without arguments launches the menu. Recovery mechanism is not user-accessible from script version **6.2.0** or later. The script will only run recovery automatically when it detects a system executing it in single user mode.
