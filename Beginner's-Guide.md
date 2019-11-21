@@ -1,3 +1,5 @@
+**This is currently work-in-progress**.
+
 **Never ran a script before? Scared of the Terminal?** No problem. This document will guide you through the entire eGPU setup process. The entire process is very straightforward. If you started by clicking the **Clone or download** button on the main page, then you've already started wrong! This guide aims to go through the majority of the steps required for setting up the system correctly.
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
