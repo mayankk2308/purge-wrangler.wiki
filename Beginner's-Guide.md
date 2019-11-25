@@ -27,7 +27,7 @@ SIP is now disabled, and we are ready to install the script.
 This step is only applicable if your Mac has the **T2** chip.
 Todo.
 
-## Step 2: Installing PurgeWrangler
+## Step 3: Installing PurgeWrangler
 Now that you are back into macOS, we can proceed to install **PurgeWrangler**. To do this, launch **Terminal**. You can search for it in Spotlight, or find it in **/Applications/Utilities/**. Then copy-paste the following command:
 ```bash
 curl -qLs $(curl -qLs https://bit.ly/2WtIESm | grep '"browser_download_url":' | cut -d'"' -f4) > purge-wrangler.sh; bash purge-wrangler.sh; rm purge-wrangler.sh
@@ -35,7 +35,7 @@ curl -qLs $(curl -qLs https://bit.ly/2WtIESm | grep '"browser_download_url":' | 
 
 The latest version of the script will automatically<sup>1</sup> install. After installation succeeds, you should see the **PurgeWrangler** menu.
 
-## Step 3: Patching macOS
+## Step 4: Patching macOS
 With **PurgeWrangler** ready to go, we can begin patching. Before moving forward, ensure that you have your external GPU assembled and ready to connect. The script will detect the eGPU configuration and automatically<sup>2</sup> apply patches for you.
 1. Assemble the eGPU.
 2. In the script menu, choose **"Setup eGPU"** by pressing **1**.
