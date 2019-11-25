@@ -4,12 +4,12 @@
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
-## Presetup
+## Step 1: Hardware
 Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
 - Connect all of the GPU's power connections.
 - Ensure GPU is slotted perfectly into the PCIe slot.
 
-## Step 1A: Disable System Integrity Protection
+## Step 2A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
 1. Power off your Mac.
 2. Power on your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
@@ -23,7 +23,7 @@ Before doing anything with the script, we need to prepare your Mac for system mo
 
 SIP is now disabled, and we are ready to install the script.
 
-## Step 1B: Disabling Secure Boot
+## Step 2B: Disabling Secure Boot
 This step is only applicable if your Mac has the **T2** chip.
 Todo.
 
