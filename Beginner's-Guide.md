@@ -4,6 +4,11 @@
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
+## Presetup
+Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
+- Connect all of the GPU's power connections.
+- Ensure GPU is slotted perfectly into the PCIe slot.
+
 ## Step 1A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
 1. Power off your Mac.
