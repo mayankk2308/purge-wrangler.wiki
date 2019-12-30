@@ -146,13 +146,13 @@ The above is only an example - the hex values do not mean anything. Finding the 
 **purge-wrangler.sh** has some other nifty features to customize your patching setup as desired. This includes the ability to specify the web driver version you wish to install, and individually apply patches.
 
 ### AMD Legacy Support
-This option is present at **[5] More Options > [1] AMD Legacy Support**. This installs a codeless **AMDLegacySupport** kext to **/Library/Extensions/** to add `IOPCITunnelCompatible: true` values for more AMD GPU architectures, thus enabling them over Thunderbolt. This will automatically be done if a legacy AMD GPU is detected.
+This option is present at **[5] More Options > [1] AMD Legacy Support**. This installs a codeless **AMDLegacySupport** kext to **/Library/Extensions/** to add `IOPCITunnelCompatible: true` values for more AMD GPU architectures, thus enabling them over Thunderbolt. This will automatically be done if a legacy AMD GPU is detected. Initially implemented by @goalque, then improved by me.
 
 ### Ti82 Support
-This option is present at **[5] More Options > [2] Enable Ti82 Support**. Ti82 patching is required to enable early **Thunderbolt 3** devices that macOS declares as *"Unsupported"*. If detected during eGPU configuration, this patch is automatically applied, but more information about the GPU is required since it could not be read.
+This option is present at **[5] More Options > [2] Enable Ti82 Support**. Ti82 patching is required to enable early **Thunderbolt 3** devices that macOS declares as *"Unsupported"*. If detected during eGPU configuration, this patch is automatically applied, but more information about the GPU is required since it could not be read. Patch by @khaosT.
 
 ### NVIDIA Web Drivers
-This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**. The script includes a comprehensive system to install NVIDIA Web Drivers directly from NVIDIA servers. The latest updates to the script bring the ability to specify a web driver version you would like to install. This is useful in cases where an older driver works better. However, during automatic eGPU setup, there will be no option to specify web driver versions.
+This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**. The script includes a comprehensive system to install NVIDIA Web Drivers directly from NVIDIA servers. The latest updates to the script bring the ability to specify a web driver version you would like to install. This is useful in cases where an older driver works better. However, during automatic eGPU setup, there will be no option to specify web driver versions. NVIDIA patches for macOS are by @goalque.
 
 ### System Diagnosis
 This option is present at **[5] More Options > [4] System Diagnosis**. This checks for edge-case configurations such as macs with discrete NVIDIA GPUs. By default, system diagnosis runs after applying patches in the automatic setup workflow.
