@@ -19,13 +19,16 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil disable
    ```
-6. If you have a Mac with the **T2** chip, skip to [Step 1B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
+6. If you have a Mac with the **T2** chip, skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP is now disabled, and we are ready to install the script.
 
 ## Step 2B: Disabling Secure Boot
-This step is only applicable if your Mac has the **T2** chip.
-Todo.
+This step is only applicable if your Mac has the **T2** chip. To do this:
+1. Get into Recovery as described previously. If you are following this guide, you are already in Recovery.
+2. Launch **Utilities > Startup Security Utility** from the menu bar. You might need to provide administrator access.
+3. Choose **No Security** to completely disable **Secure Boot** for macOS.
+4. Reboot your system.
 
 ## Step 3: Installing PurgeWrangler
 Now that you are back into macOS, we can proceed to install **PurgeWrangler**. To do this, launch **Terminal**. You can search for it in Spotlight, or find it in **/Applications/Utilities/**. Then copy-paste the following command:
