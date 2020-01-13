@@ -1,6 +1,4 @@
-**This is currently work-in-progress**.
-
-**Never ran a script before? Scared of the Terminal?** No problem. This document will guide you through the entire eGPU setup process. The entire process is very straightforward. If you started by clicking the **Clone or download** button on the main page, then you've already started wrong! This guide aims to go through the majority of the steps required for setting up the system correctly.
+This document will guide you through the entire eGPU setup process. The entire process is very straightforward. If you started by clicking the **Clone or download** button on the main page, then you've already started wrong. This guide aims to go through the majority of the steps required for setting up the system correctly.
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
@@ -36,10 +34,10 @@ Now that you are back into macOS, we can proceed to install **PurgeWrangler**. T
 curl -qLs $(curl -qLs https://bit.ly/2WtIESm | grep '"browser_download_url":' | cut -d'"' -f4) > purge-wrangler.sh; bash purge-wrangler.sh; rm purge-wrangler.sh
 ```
 
-The latest version of the script will automatically<sup>1</sup> install. After installation succeeds, you should see the **PurgeWrangler** menu.
+The latest version of the script will automatically<sup>**F1**</sup> install. After installation succeeds, you should see the **PurgeWrangler** menu. You will require your **administrator account password**.
 
 ## Step 4: Patching macOS
-With **PurgeWrangler** ready to go, we can begin patching. Before moving forward, ensure that you have your external GPU assembled and ready to connect. The script will detect the eGPU configuration and automatically<sup>2</sup> apply patches for you.
+With **PurgeWrangler** ready to go, we can begin patching. Before moving forward, ensure that you have your external GPU assembled and ready to connect. The script will detect the eGPU configuration and automatically<sup>**F2**</sup> apply patches for you.
 1. Assemble the eGPU.
 2. In the script menu, choose **"Setup eGPU"** by pressing **1**.
 3. Connect your eGPU to your Mac.
@@ -50,4 +48,11 @@ The script will now execute. You will see something like this happen:
 Once the script completes installing patches, you will have the option to reboot the system. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **N**. Otherwise press **Y** to reboot and apply patches.
 
 ## Footnotes
-Todo.
+<sup>**F1**</sup>In rare cases, the installation command will fail because downloads via Github API, which the command uses, are limited per hour. To bypass this:
+1. Download the script from [releases](https://github.com/mayankk2308/purge-wrangler/releases).
+2. Launch Terminal. Type `sh` followed by a space.
+3. Drag the downloaded script file into Terminal.
+4. Press **Enter** to execute and enter your **administrator password**.
+
+<sup>**F2**</sup>The script cannot automatically apply patches if the eGPU enclosure you are using is marked unsupported by macOS. In this scenario, the Ti82 patch will be automatically applied, but you will have to provide more information about the GPU vendor. Patching will proceed as normal after. For detail information, see the [FAQ](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ).
+
