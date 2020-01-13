@@ -2,6 +2,9 @@ This document will guide you through the entire eGPU setup process. The entire p
 
 Before moving forward, I suggest opening up this guide on a phone or tablet as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
+## Disclaimer
+This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system.
+
 ## Step 1: Hardware
 Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
 - Connect all of the GPU's power connections.
