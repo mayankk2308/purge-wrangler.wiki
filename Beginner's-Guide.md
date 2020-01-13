@@ -51,7 +51,8 @@ Once the script completes installing patches, you will have the option to reboot
 <sup>**F1**</sup>In rare cases, the installation command will fail because downloads via Github API, which the command uses, are limited per hour. To bypass this:
 1. Download the script from [releases](https://github.com/mayankk2308/purge-wrangler/releases).
 2. Launch Terminal. Type `sh` followed by a space.
-3. Drag the downloaded script file into Terminal.
+3. Drag the downloaded script file into Terminal. Your Terminal window will look similar to this:
+   ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/altern-install.png)
 4. Press **Enter** to execute and enter your **administrator password**.
 
 <sup>**F2**</sup>The script cannot automatically apply patches if the eGPU enclosure you are using is marked unsupported by macOS. In this scenario, the Ti82 patch will be automatically applied, but you will have to provide more information about the GPU vendor. Patching will proceed as normal after. For detail information, see the [FAQ](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ).
