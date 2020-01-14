@@ -72,5 +72,5 @@ This will restore your system to a clean state.
    ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/altern-install.png)
 4. Press **Enter** to execute and enter your **administrator password**.
 
-<sup>**F2**</sup>The script cannot automatically apply patches if the eGPU enclosure you are using is marked unsupported by macOS. In this scenario, the Ti82 patch will be automatically applied, but you will have to provide more information about the GPU vendor. Patching will proceed as normal after. For detail information, see the [FAQ](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ).
+<sup>**F2**</sup>The script cannot automatically apply patches if the eGPU enclosure you are using is marked unsupported by macOS. In this scenario, the Ti82 patch will be automatically applied, but you will have to provide more information about the GPU vendor. Patching will proceed as normal after. For detail information, see the [FAQ](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ). In another scenario, it may be possible that script auto-detection may cause a crash. This is an issue with Navi GPUs currently ([#44](https://github.com/mayankk2308/purge-wrangler/issues/44)). Just set up the eGPU without connecting it to the Mac. Once patching completes and system is rebooted, the eGPU should work as expected.
 
