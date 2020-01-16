@@ -2,7 +2,7 @@ Different hardware configurations lead to different complications. The following
 
 | Integrated GPU | Discrete GPU | External GPU | Dependency | Complications |
 | :------------: | :----------: | :----------: | :--------: | :------------ |
-| **Intel** | None | AMD | macOS Drivers | Some models may require plugging in the eGPU after boot. |
+| **Intel** | None | AMD | macOS Drivers | 2015 model may require plugging in the eGPU after boot. |
 | **Intel** | None | NVIDIA | NVIDIA Web Drivers | Drivers need to be available for the running macOS version. |
 | None | **NVIDIA** | AMD | macOS Drivers | Only internal monitor can be used. Apps can be accelerated using [set-eGPU.sh](https://github.com/mayankk2308/set-egpu). |
 | None | **NVIDIA** | NVIDIA | NVIDIA Web Drivers | OpenCL/GL compute capabilities may be lost due to NVIDIA Web Drivers. |
