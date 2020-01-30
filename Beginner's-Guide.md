@@ -12,6 +12,7 @@ A system backup is always recommended before using patches on macOS. I suggest u
 Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
 - Connect all of the GPU's power connections.
 - Ensure GPU is slotted perfectly into the PCIe slot.
+- Disconnect all Thunderbolt peripherals from your Mac (except displays if required, such as with Mac mini).
 
 ## Step 2A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
