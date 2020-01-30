@@ -16,15 +16,14 @@ Ensure that you have the right hardware and it is assembled correctly. Quick che
 
 ## Step 2A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
-1. Power off your Mac.
-2. Power on your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
+1. Restart your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
 3. For **macOS Catalina or newer**, you may have to login using your credentials before moving forward.
 4. Once you are in, go to **Utilities > Terminal** from the menu bar.
 5. Type in the following command in **Terminal**:
    ```bash
    csrutil disable
    ```
-6. If you have a Mac with the **T2** chip, skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
+6. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP is now disabled, and we are ready to install the script.
 
