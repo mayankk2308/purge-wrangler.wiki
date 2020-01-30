@@ -57,7 +57,7 @@ Once the script completes installing patches, you will have the option to reboot
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
 
 ## Recovery
-If you are unable to boot into macOS, boot while pressing **⌘ + S**, then enter the following commands:
+If you are unable to boot into macOS, boot while pressing **⌘S**, then enter the following commands:
 ```bash
 mount -uw /
 purge-wrangler
