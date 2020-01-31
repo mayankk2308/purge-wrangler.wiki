@@ -53,6 +53,11 @@ The script will now execute. You will see something like this happen:
 
 Once the script completes installing patches, you will have the option to reboot the system. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **N**. Otherwise press **Y** to reboot and apply patches. If the system crashes during patch, see footnote **F2**.
 
+To use the script again, you can simply type the following in Terminal:
+```
+purge-wrangler
+```
+
 ## Uninstall
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
 
