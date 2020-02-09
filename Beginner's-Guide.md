@@ -37,7 +37,7 @@ This step is only applicable if your Mac has the **T2** chip. To do this:
 ## Step 3: Installing PurgeWrangler
 Now that you are back into macOS, we can proceed to install **PurgeWrangler**. To do this, launch **Terminal**. You can search for it in Spotlight, or find it in **/Applications/Utilities/**. Then copy-paste the following command:
 ```bash
-curl -qLs $(curl -qLs https://bit.ly/2WtIESm | grep '"browser_download_url":' | cut -d'"' -f4) > purge-wrangler.sh; bash purge-wrangler.sh; rm purge-wrangler.sh
+curl -qLs $(curl -qLs https://bit.ly/2WtIESm | grep '"browser_download_url":' | cut -d'"' -f4) > purge-wrangler.sh; sh purge-wrangler.sh; rm purge-wrangler.sh
 ```
 
 The latest version of the script will automatically<sup>**F1**</sup> install. After installation succeeds, you should see the **PurgeWrangler** menu. You will require your **administrator account password**.
