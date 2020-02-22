@@ -19,7 +19,7 @@ In macOS Mojave, Apple removed the necessary APIs that NVIDIA-provided graphics 
 No. They require newer NVIDIA drivers, which macOS does not have. Plus, third-party GPU drivers are not supported as of macOS Mojave - see questions above.
 
 ### Should I enable AMD Legacy Support if asked?
-As explained in the installation section, you only need this for AMD GPUs **not** mentioned in Apple's [eGPU Support document](https://support.apple.com/en-us/HT208544), such as the **R9 Nano** or **R9 Fury**. Enabling this for any other GPUs yields no benefit, but is also not harmful.
+As explained in the installation section, you only need this for AMD GPUs **not** mentioned in Apple's [eGPU Support document](https://support.apple.com/en-us/HT208544), such as the **R9 Nano** or **R9 Fury**. Enabling this for any other GPUs yields no benefit, but is also not harmful. Also note that all AMD GPUs are not supported. Your success will vary if using any pre-Polaris AMD GPU.
 
 ### What happens if I update a patched macOS system?
 After a macOS version update or security updates, purge-wrangler patches are removed. In this scenario, you may see a prompt after rebooting that will suggest reinstalling the patches. Choosing to do so will launch Terminal and run the setup procedure immediately.
