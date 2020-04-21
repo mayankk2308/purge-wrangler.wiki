@@ -16,7 +16,7 @@ If asked this question while setting up your eGPU, the answer depends on the NVI
 In macOS Mojave, Apple removed the necessary APIs that NVIDIA-provided graphics drivers used for accelerating their graphics processors. The script uses a simple check to see if it is possible to run NVIDIA drivers for an older macOS version, and patches it for the new version if so. If not, then patching terminates.
 
 ### Are Maxwell or newer NVIDIA GPUs supported on macOS?
-No. They require newer NVIDIA drivers, which macOS Mojave does not have. Plus, third-party GPU drivers are not supported as of macOS Mojave - see questions above.
+No. They require newer NVIDIA drivers, which macOS Mojave does not have. Plus, third-party GPU drivers are not supported as of macOS Mojave - see questions above. The last supported version was **macOS High Sierra**.
 
 ### Should I enable AMD Legacy Support if asked?
 As explained in the installation section, you only need this for AMD GPUs **not** mentioned in Apple's [eGPU Support document](https://support.apple.com/en-us/HT208544), such as the **R9 Nano** or **R9 Fury**. Enabling this for any other GPUs yields no benefit, but is also not harmful. Also note that all AMD GPUs are not supported. Your success will vary if using any pre-Polaris AMD GPU.
