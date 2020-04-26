@@ -51,7 +51,7 @@ With **PurgeWrangler** ready to go, we can begin patching. Before moving forward
 The script will now execute. You will see something like this happen:
 ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/setup-egpu.gif)
 
-Once the script completes installing patches, you will have the option to reboot the system. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **N**. Otherwise press **Y** to reboot and apply patches. If the system crashes during patch, see footnote **F2**.
+Script **v6.2.4** or newer will tell you to **disconnect your eGPU** before proceeding to patch. This is required for some GPUs that may cause crashes - such as Navi. You can choose to skip this by pressing **ESC** if you want. Once the script completes installing patches, you will have the option to reboot the system. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **N**. Otherwise press **Y** to reboot and apply patches. If the system crashes during patch, see footnote **F2**.
 
 To use the script again, you can simply type the following in Terminal:
 ```
