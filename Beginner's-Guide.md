@@ -62,10 +62,37 @@ purge-wrangler
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
 
 ## Recovery
-If you are unable to boot into macOS, boot while pressing **⌘S**, then enter the following commands:
-```bash
-mount -uw /
-purge-wrangler
+If you are unable to boot into macOS, boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to macOS, so in my commands, I would enter "macOS". Type in the following commands:
+```sh
+# Step 1 - Mount Boot Volume
+
+# If you have FileVault enabled:
+diskutil apfs unlockVolume "Macintosh HD"
+# Type in your password for the account/disk (you won't see it as you type).
+
+# If you don't have FileVault enabled:
+diskutil apfs mount "Macintosh HD"
+
+# Step 2 - Recovering Kexts
+
+# Make sure to use your volume name here. Press TAB to autocomplete names in Terminal:
+cd /Volumes/Macintosh\ HD
+
+# Overwrite the patched kexts with clean copies:
+usr/bin/rsync -a Library/Application\ Support/Purge-Wrangler/Kexts/* System/Library/Extensions/
+
+# Fix permissions and rebuild kernel cache:
+chmod -R 755 System/Library/Extensions/
+chown -R root:wheel System/Library/Extensions/
+kextcache -i /Volumes/Macintosh\ HD
+
+# Make sure you don't see any errors. Once everything is complete,
+# you will see something like this in Terminal:
+KernelCache ID: ...
+# Which indicates a cache being built.
+
+# Step 3 - Reboot
+reboot
 ```
 This will restore your system to a clean state.
 
