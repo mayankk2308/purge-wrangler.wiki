@@ -81,6 +81,9 @@ cd /Volumes/Macintosh\ HD
 # Overwrite the patched kexts with clean copies:
 usr/bin/rsync -a Library/Application\ Support/Purge-Wrangler/Kexts/* System/Library/Extensions/
 
+# If legacy support for AMD GPUs was installed, remove that kext as well:
+rm -rf Library/Extensions/AMDLegacySupport.kext
+
 # Fix permissions and rebuild kernel cache:
 chmod -R 755 System/Library/Extensions/
 chown -R root:wheel System/Library/Extensions/
