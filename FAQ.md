@@ -1,5 +1,8 @@
 These are some of the most frequently asked questions regarding this script and eGPU support in general. Of course, the list is not exhaustive, so always search for more information via other resources for questions not listed here.
 
+### My mac crashes on plugging in the eGPU when the script tells me to. What to do?
+This is known to happen with Navi GPUs (#44). Don't plug the eGPU in. Instead press ESCAPE and answer the questions as required.
+
 ### Why is eGPU not working on Thunderbolt 1/2 system on Catalina?
 See installation notes. If you are running **macOS 10.15.1 or later**, use script version **v6.1.0** or newer.
 
