@@ -64,7 +64,7 @@ purge-wrangler
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
 
 ## Recovery
-If you are unable to boot into macOS, boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to macOS, so in my commands, I would enter "macOS". Type in the following commands:
+If you are unable to boot into macOS, boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to **macOS**, so in my commands, I would enter "macOS". So if your boot disk name is **Macintosh HD**, the recovery commands will be as follows:
 ```sh
 # Step 1 - Mount Boot Volume
 
