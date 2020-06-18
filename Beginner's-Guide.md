@@ -46,7 +46,9 @@ The latest version of the script will automatically<sup>**F1**</sup> install. Af
 With **PurgeWrangler** ready to go, we can begin patching. Before moving forward, ensure that you have your external GPU assembled and ready to connect, and disconnect all other Thunderbolt devices. The script will detect the eGPU configuration and automatically<sup>**F2**</sup> apply patches for you.
 1. Assemble the eGPU.
 2. In the script menu, choose **"Setup eGPU"** by pressing **1**.
-3. Connect your eGPU to your Mac. Skip if using Navi GPU ([#44](https://github.com/mayankk2308/purge-wrangler/issues/44)).
+3. Connect your eGPU to your Mac.
+
+> ⚠️ Navi GPUs can crash on Thunderbolt 1 & 2 systems when plugging in. If so, skip **Step 3**. Refer to [#44](https://github.com/mayankk2308/purge-wrangler/issues/44).
 
 The script will now execute. You will see something like this happen:
 ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/setup-egpu.gif)
