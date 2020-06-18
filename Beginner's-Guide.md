@@ -6,7 +6,9 @@ Before moving forward, I suggest **opening up this guide on a phone or tablet** 
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
 
 ## Preparations
-A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). Unsupported installation of newer operating systems on legacy Macs via **dosdude** patches is not supported at this time. An internet connection is required for downloading some patches.
+A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches.
+
+> ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported.
 
 ## Step 1: Hardware
 Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
