@@ -2,7 +2,7 @@ This document is the official script guide and guarantees accuracy. There are ma
 
 Before moving forward, I suggest **opening up this guide on a phone or tablet** as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
-> 🛑 If you are running **macOS Big Sur**, it is not currently supported.
+> ⚠️ **macOS Big Sur** is currently not supported.
 
 ## Disclaimer
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
