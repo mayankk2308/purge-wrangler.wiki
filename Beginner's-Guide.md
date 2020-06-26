@@ -2,7 +2,7 @@ This document is the official script guide and guarantees accuracy. There are ma
 
 Before moving forward, I suggest **opening up this guide on a phone or tablet** as the steps will require rebooting your Mac as you go along. If you have any trouble, make sure to check out the footnotes for the specific section, marked by superscript numbers - like this example<sup>footnote</sup>.
 
-> ⚠️ **macOS Big Sur** is currently not supported.
+> ⚠️ **macOS Big Sur (11.0)** is currently not supported. Please wait for **v6.3.0** of the script.
 
 ## Disclaimer
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
@@ -10,7 +10,7 @@ This script moves core system files associated with macOS. While any of the pote
 ## Preparations
 A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches.
 
-> ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported.
+> ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported. However, Macs that natively supported **macOS Catalina** could possibly work.
 
 ## Step 1: Hardware
 Ensure that you have the right hardware and it is assembled correctly. Quick checklist:
