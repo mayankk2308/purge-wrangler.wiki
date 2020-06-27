@@ -97,11 +97,14 @@ mount -uw /Volumes/Macintosh\ HD
 diskutil apfs listsnapshots /Volumes/Macintosh\ HD
 
 # You will see snapshots created by this script. Restore to a previously working one.
-# For example, if after patching, the newest snapshot is "PurgeWrangler Fri Jun 26 20:39:56 PDT 2020", copy an older one.
-# Let's say we have an older snapshot "PurgeWrangler Fri Jun 26 20:20:50 PDT 2020" where system was working after that time.
-# So choose that snapshot and copy it's name.
+# For example, if after patching, the newest broken snapshot is 
+# "PurgeWrangler Fri Jun 26 20:39:56 PDT 2020", copy an older one.
+# Let's say we have an older snapshot "PurgeWrangler Fri Jun 26 20:20:50 PDT 2020" 
+# where system was working after that time. Choose that snapshot and copy it's name.
 # Tag the older snapshot for booting as follows:
-/System/Library/Filesystems/apfs.fs/Contents/Resources/apfs_systemsnapshot -r "PurgeWrangler Fri Jun 26 20:20:50 PDT 2020" -v /Volumes/Macintosh\ HD
+/System/Library/Filesystems/apfs.fs/Contents/Resources/apfs_systemsnapshot \
+-r "PurgeWrangler Fri Jun 26 20:20:50 PDT 2020" \
+-v /Volumes/Macintosh\ HD
 # Paste the snapshot's name (in quotes) for the -r argument, as demonstrated above.
 
 # Reboot on older snapshot.
