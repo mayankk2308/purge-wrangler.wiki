@@ -52,7 +52,7 @@ With **PurgeWrangler** ready to go, we can begin patching. Before moving forward
 2. In the script menu, choose **"Setup eGPU"** by pressing **1**.
 3. Connect your eGPU to your Mac.
 
-> ⚠️ Navi GPUs can crash on Thunderbolt 1 & 2 systems when plugging in. If so, skip **Step 3**. Refer to [#44](https://github.com/mayankk2308/purge-wrangler/issues/44).
+> ⚠️ Navi GPUs can crash on Thunderbolt 1 & 2 systems when plugging in. If so, skip **Step 3**. Refer to [Manual Setup](./Beginner's-Guide#manual-setup).
 
 The script will now execute. You will see something like this happen:
 ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/setup-egpu.gif)
@@ -63,6 +63,16 @@ To use the script again, you can simply type the following in Terminal:
 ```
 purge-wrangler
 ```
+
+### Manual Setup
+You can also set up eGPU support without plugging in your eGPU. In this scenario, you will have to provide additional information.
+1. **Ti82 Support**: This is for old-generation Thunderbolt 3 devices only. One example is the **Razer Core V2**. To find out if you need this patch, connect your eGFX enclosure to macOS, go to **About This Mac > System Report... > Thunderbolt**, and check to see if the device reports as "Unsupported". If so, you need this patch. Otherwise not.
+   > ⚠️ **macOS Big Sur** currently does not support the Ti82 patch.
+2. **eGPU Vendor**: If you are using AMD GPUs, choose AMD. For NVIDIA, choose NVIDIA. Trivial.
+3. **Legacy AMD Support**: If you are using any GPU not listed in Apple's [eGPU support document](https://support.apple.com/en-us/HT208544), you need this.
+4. **NVIDIA Web Drivers**: Required for any Maxwell (9xx, 750 Ti) or newer NVIDIA GPU.
+   > ⚠️ **macOS Mojave** and later do not have web drivers available.
+
 
 ## Uninstall
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
