@@ -27,7 +27,11 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil disable
    ```
-6. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
+6. If running **macOS 11** or newer, you must also disable **ART**:
+   ```bash
+   csrutil authenticated-root disable
+   ```
+7. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP is now disabled, and we are ready to install the script. **DO NOT RE-ENABLE SIP AFTER USING THE SCRIPT**.
 
