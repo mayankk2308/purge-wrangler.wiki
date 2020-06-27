@@ -103,6 +103,10 @@ diskutil apfs listsnapshots /Volumes/Macintosh\ HD
 # Tag the older snapshot for booting as follows:
 /System/Library/Filesystems/apfs.fs/Contents/Resources/apfs_systemsnapshot -r "PurgeWrangler Fri Jun 26 20:20:50 PDT 2020" -v /Volumes/Macintosh\ HD
 # Paste the snapshot's name (in quotes) for the -r argument, as demonstrated above.
+
+# Reboot on older snapshot.
+reboot
+# Your system should be functional again. Use script's uninstall option to fix your live volume too.
 ```
 
 ### Recovery Process on macOS 10
