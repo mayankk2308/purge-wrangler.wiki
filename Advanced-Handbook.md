@@ -147,6 +147,8 @@ This option is present at **[5] More Options > [1] AMD Legacy Support**. This in
 ### Ti82 Support
 This option is present at **[5] More Options > [2] Enable Ti82 Support**. Ti82 patching is required to enable early **Thunderbolt 3** devices that macOS declares as *"Unsupported"*. If detected during eGPU configuration, this patch is automatically applied, but more information about the GPU is required since it could not be read. Patch by **@khaosT**.
 
+> ⚠️ Ti82 patch(es) currently not support on **macOS Big Sur (11.0)**.
+
 ### NVIDIA Web Drivers
 This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**. The script includes a comprehensive system to install NVIDIA Web Drivers directly from NVIDIA servers. The latest updates to the script bring the ability to specify a web driver version you would like to install. This is useful in cases where an older driver works better. However, during automatic eGPU setup, there will be no option to specify web driver versions. NVIDIA patches for macOS are by **@goalque**.
 
