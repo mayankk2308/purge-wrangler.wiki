@@ -6,11 +6,7 @@ This document assumes you are familiar with the pre-requisites and capabilities 
 ### Getting Pre-Release Builds
 If you are an advanced user willing to test the newest unreleased versions of **purge-wrangler.sh**, use the following command to install the latest build of the script:
 ```bash
-curl -qLs https://bit.ly/2U1zdF5 > purge-wrangler.sh; bash purge-wrangler.sh; rm purge-wrangler.sh
-```
-If using **git**, it may be preferable to keep a working local clone of the repository. This can be done with:
-```bash
-git clone https://github.com/mayankk2308/purge-wrangler.git
+curl -qLs https://bit.ly/2U1zdF5 > purge-wrangler.sh; sed -i "" -e "s/\${script_ver}/master/g" purge-wrangler.sh; sh purge-wrangler.sh; rm purge-wrangler.sh
 ```
 Always know that unreleased builds of the script can potentially cause problems and may even render your system unbootable in worst-case scenarios. For example, if a new build of the script has a bug in its recovery mechanism, it may leave the system unbootable. It is recommended to use an [extra installation of macOS](https://support.apple.com/en-us/HT208891) for testing.
 
