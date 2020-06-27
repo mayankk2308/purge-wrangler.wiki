@@ -1,7 +1,7 @@
 With every open source project, testing and collaboration are key in building trust and ensuring an efficient, bug-free, and smooth user experience. This document serves as a guide for advanced users willing to try unreleased versions of the script, and developers to add functionality and capability to **purge-wrangler.sh**.
 
 ## The Basics
-This document assumes you are familiar with the pre-requisites and capabilities of the script. If not, it is best that you read the wiki and try out the release version of the script before diving into testing or development.
+This document assumes you are familiar with the [pre-requisites](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#preparations) and capabilities of the script. If not, it is best that you read the wiki and try out the release version of the script before diving into testing or development.
 
 ### Getting Pre-Release Builds
 If you are an advanced user willing to test the newest unreleased versions of **purge-wrangler.sh**, use the following command to install the latest build of the script:
