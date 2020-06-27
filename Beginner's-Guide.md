@@ -56,7 +56,7 @@ With **PurgeWrangler** ready to go, we can begin patching. Before moving forward
 2. In the script menu, choose **"Setup eGPU"** by pressing **1**.
 3. Connect your eGPU to your Mac.
 
-> ⚠️ Navi GPUs can crash on Thunderbolt 1 & 2 systems when plugging in. If so, skip **Step 3**. Refer to [Manual Setup](./Beginner's-Guide#manual-setup).
+> ⚠️ Navi GPUs can crash Thunderbolt 1 & 2 systems when plugging in. This is a macOS bug. Skip **Step 3** and instead use [Manual Setup](./Beginner's-Guide#manual-setup).
 
 The script will now execute. You will see something like this happen:
 ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/setup-egpu.gif)
