@@ -10,6 +10,9 @@ curl -qLs https://bit.ly/2U1zdF5 > purge-wrangler.sh; sed -i "" -e "s/\${script_
 ```
 Always know that unreleased builds of the script can potentially cause problems and may even render your system unbootable in worst-case scenarios. Generally, I thoroughly vet the script before publishing code to this repository, so you are less likely to be in this position, but I'd still suggest being cautious. It is recommended to use an [extra installation of macOS](https://support.apple.com/en-us/HT208891) for testing.
 
+### Quick Recovery
+The latest builds of the script create **Time Machine** snapshots as well - allowing easy reverting via Time Machine when booted into **macOS Recovery**. Simply choose the **Restore from Time Machine** option in recovery and choose the latest available snapshot.
+
 ### Script Options
 There are convenient command-line arguments for the script that advanced users may prefer using, enumerated in the following table.
 
