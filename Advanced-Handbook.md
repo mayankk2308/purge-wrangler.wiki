@@ -28,7 +28,7 @@ Use the [Issues](https://github.com/mayankk2308/purge-wrangler/issues) section o
 Code contributions are done only via pull requests. Please use the [Pull Requests](https://github.com/mayankk2308/purge-wrangler/pulls) section on the repository to contribute. All contributions will be reviewed and tested thoroughly. If you are contributing a new patch, feel free to add yourself to the [README](./README.md) as a contributor for the patch.
 
 ### Recovering From Worst-Case Scenarios
-All worst-case scenarios can be easily recoverable by simply reinstalling [macOS via recovery](https://support.apple.com/en-us/HT204904) or following [recovery mechanisms](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide). I recommend having an additional [bootable installer](https://support.apple.com/en-us/HT201372) ready as well, to not have to always download the entire operating system each time. After reinstalling macOS, get rid of outdated script components:
+All worst-case scenarios can be easily recoverable by simply reinstalling [macOS via recovery](https://support.apple.com/en-us/HT204904) or following [recovery mechanisms](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery). I recommend having an additional [bootable installer](https://support.apple.com/en-us/HT201372) ready as well, to not have to always download the entire operating system each time. After reinstalling macOS, get rid of outdated script components:
 ```bash
 sudo rm /usr/local/bin/purge-wrangler && \
 sudo rm -rf /Library/Application\ Support/Purge-Wrangler
