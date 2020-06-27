@@ -19,7 +19,7 @@ There are convenient command-line arguments for the script that advanced users m
 | Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. |
 | System Status | `-s` | Shows the current status of some of the components of the system and any modifications made using the script. |
 
-Running without arguments launches the menu. Recovery mechanism is not user-accessible from script version **6.2.0** or later. The script will only run recovery automatically when it detects a system executing it in single user mode.
+Running without arguments launches the menu. Newer versions of the script have removed the recovery mechanism. Please refer to the [recovery process](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery) stated in the [Beginner's Guide](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide).
 
 ### Reporting Problems
 Use the [Issues](https://github.com/mayankk2308/purge-wrangler/issues) section on the repository to report any problems with the script. Please follow the templates for bug reports and feature requests. Try not to open duplicate issues.
@@ -28,7 +28,7 @@ Use the [Issues](https://github.com/mayankk2308/purge-wrangler/issues) section o
 Code contributions are done only via pull requests. Please use the [Pull Requests](https://github.com/mayankk2308/purge-wrangler/pulls) section on the repository to contribute. All contributions will be reviewed and tested thoroughly. If you are contributing a new patch, feel free to add yourself to the [README](./README.md) as a contributor for the patch.
 
 ### Recovering From Worst-Case Scenarios
-All worst-case scenarios can be easily recoverable by simply reinstalling [macOS via recovery](https://support.apple.com/en-us/HT204904). I recommend having an additional [bootable installer](https://support.apple.com/en-us/HT201372) ready as well, to not have to always download the entire operating system each time. After reinstalling macOS, get rid of outdated script components:
+All worst-case scenarios can be easily recoverable by simply reinstalling [macOS via recovery](https://support.apple.com/en-us/HT204904) or following [recovery mechanisms](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide). I recommend having an additional [bootable installer](https://support.apple.com/en-us/HT201372) ready as well, to not have to always download the entire operating system each time. After reinstalling macOS, get rid of outdated script components:
 ```bash
 sudo rm /usr/local/bin/purge-wrangler && \
 sudo rm -rf /Library/Application\ Support/Purge-Wrangler
@@ -113,7 +113,7 @@ present_menu() {
 #### Patching Mechanisms
 Patching is always a **3-step** process - creating a hexadecimal patchable representation of a binary, replacing hex values in this representation, and converting back to an executable, now patched. The reason for using three separate functions is to allow for multiple patches in a single binary with ease.
 
-One cool aspect about the patching mechanisms that you might notice is the lack of `rm` and preference of `rsync`. This is done to minimize the potential of losing files completely, however it does not necessarily protect against corruption. Corruption fallbacks are dealt with by the recovery mechanism described ahead.
+One cool aspect about the patching mechanisms that you might notice is the lack of `rm` and preference of `rsync`. This is done to minimize the potential of losing files completely, however it does not necessarily protect against corruption. This why backups are crucial.
 
 ##### API Definition
 The patching mechanisms consist of three primary functions:
@@ -154,7 +154,7 @@ This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**.
 This option is present at **[5] More Options > [4] System Diagnosis**. This checks for edge-case configurations such as macs with discrete NVIDIA GPUs. By default, system diagnosis runs after applying patches in the automatic setup workflow.
 
 ### Recovery
-As of script **v6.2.0**, this option is not user-accessible. Fundamentally, the end result of running **Uninstall** is supposed to be the same. However, since patching and unpatching are non-atomic operations, there may be an undefined number of unprecedented situations where the mechanisms go wrong and files are lost/misplaced. In such a scenario, undoing patches would not work. By maintaining an invariant that a **kext backup** must occur before any patch, any patching failure can be recovered even if the uninstallation mechanism fails by relying on the last backup (hence called 'recovery'). In this case a cure is better than prevention. When the script is executed in [Single User Mode](http://osxdaily.com/2018/10/29/boot-single-user-mode-mac/), this operation is executed by default and no other capabilities are available.
+As of script **v6.2.0**, this option is not user-accessible, and newer versions of the script do not support recovery mode at all. Recovery is now a [manual procedure](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery) due to the inability to execute kernel cache rebuilds in single user mode. A full-fledged recovery system that can execute in macOS Recovery's Terminal is under consideration.
 
 ## What's Ahead
 It is clear that **Apple** will never be incorporating support for external GPUs for **Thunderbolt 1/2** Macs, and for now, neither for **NVIDIA eGPUs**. My hope is that as long as we see operating system updates for the last **Thunderbolt 2** Mac, the patches continue to function. Beyond that, we have to move on to other things (and devices :p).
