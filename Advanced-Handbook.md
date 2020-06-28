@@ -43,6 +43,26 @@ If you want to switch back to a release build:
 
 In case of a situation where the uninstallation mechanism has a bug, it is wiser to reinstall macOS and clean out the script components as described above.
 
+## Additional Features
+**purge-wrangler.sh** has some other nifty features to customize your patching setup as desired. This includes the ability to specify the web driver version you wish to install, and individually apply patches.
+
+### AMD Legacy Support
+This option is present at **[5] More Options > [1] AMD Legacy Support**. This installs a codeless **AMDLegacySupport** kext to **/Library/Extensions/** to add `IOPCITunnelCompatible: true` values for more AMD GPU architectures, thus enabling them over Thunderbolt. This will automatically be done if a legacy AMD GPU is detected. Initially implemented by **@goalque**, after which I made it totally codeless and OS-agnostic.
+
+### Ti82 Support
+This option is present at **[5] More Options > [2] Enable Ti82 Support**. Ti82 patching is required to enable early **Thunderbolt 3** devices that macOS declares as *"Unsupported"*. If detected during eGPU configuration, this patch is automatically applied, but more information about the GPU is required since it could not be read. Patch by **@khaosT**.
+
+> ⚠️ Ti82 patch(es) currently not supported on **macOS Big Sur (11.0)**.
+
+### NVIDIA Web Drivers
+This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**. The script includes a comprehensive system to install NVIDIA Web Drivers directly from NVIDIA servers. The latest updates to the script bring the ability to specify a web driver version you would like to install. This is useful in cases where an older driver works better. However, during automatic eGPU setup, there will be no option to specify web driver versions. NVIDIA patches for macOS are by **@goalque**.
+
+### System Diagnosis
+This option is present at **[5] More Options > [4] System Diagnosis**. This checks for edge-case configurations such as macs with discrete NVIDIA GPUs. By default, system diagnosis runs after applying patches in the automatic setup workflow.
+
+### Recovery
+As of script **v6.2.0**, this option is not user-accessible, and newer versions of the script do not support recovery mode at all. Recovery is now a [manual procedure](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery) due to the inability to execute kernel cache rebuilds in single user mode. A full-fledged recovery system that can execute in macOS Recovery's Terminal is under consideration.
+
 ## Deep Dive
 This section dives deeper into some key mechanisms involved in **purge-wrangler.sh** and how you can leverage them to add your own capabilities. This section is updated according to the document revision, which corresponds to the planned/deployed script version.
 
@@ -140,26 +160,6 @@ create_patched_binary "${extension_to_patch}"
 Keep in mind that it is wise to add checks and handle any edge cases (previously patched system, for example), and always ensure that patches can work alongside already-present patches.
 
 The above is only an example - the hex values do not mean anything. Finding the right hex values to patch or replace requires reverse engineering expertise. I personally prefer using [Ghidra](https://ghidra-sre.org) for macOS reverse engineering and patch testing.
-
-## Additional Features
-**purge-wrangler.sh** has some other nifty features to customize your patching setup as desired. This includes the ability to specify the web driver version you wish to install, and individually apply patches.
-
-### AMD Legacy Support
-This option is present at **[5] More Options > [1] AMD Legacy Support**. This installs a codeless **AMDLegacySupport** kext to **/Library/Extensions/** to add `IOPCITunnelCompatible: true` values for more AMD GPU architectures, thus enabling them over Thunderbolt. This will automatically be done if a legacy AMD GPU is detected. Initially implemented by **@goalque**, after which I made it totally codeless and OS-agnostic.
-
-### Ti82 Support
-This option is present at **[5] More Options > [2] Enable Ti82 Support**. Ti82 patching is required to enable early **Thunderbolt 3** devices that macOS declares as *"Unsupported"*. If detected during eGPU configuration, this patch is automatically applied, but more information about the GPU is required since it could not be read. Patch by **@khaosT**.
-
-> ⚠️ Ti82 patch(es) currently not supported on **macOS Big Sur (11.0)**.
-
-### NVIDIA Web Drivers
-This option is present at **[5] More Options > [3] Install NVIDIA Web Drivers**. The script includes a comprehensive system to install NVIDIA Web Drivers directly from NVIDIA servers. The latest updates to the script bring the ability to specify a web driver version you would like to install. This is useful in cases where an older driver works better. However, during automatic eGPU setup, there will be no option to specify web driver versions. NVIDIA patches for macOS are by **@goalque**.
-
-### System Diagnosis
-This option is present at **[5] More Options > [4] System Diagnosis**. This checks for edge-case configurations such as macs with discrete NVIDIA GPUs. By default, system diagnosis runs after applying patches in the automatic setup workflow.
-
-### Recovery
-As of script **v6.2.0**, this option is not user-accessible, and newer versions of the script do not support recovery mode at all. Recovery is now a [manual procedure](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery) due to the inability to execute kernel cache rebuilds in single user mode. A full-fledged recovery system that can execute in macOS Recovery's Terminal is under consideration.
 
 ## What's Ahead
 It is clear that **Apple** will never be incorporating support for external GPUs for **Thunderbolt 1/2** Macs, and for now, neither for **NVIDIA eGPUs**. My hope is that as long as we see operating system updates for the last **Thunderbolt 2** Mac, the patches continue to function. Beyond that, we have to move on to other things (and devices :p).
