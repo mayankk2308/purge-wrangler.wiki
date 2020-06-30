@@ -31,6 +31,7 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil authenticated-root disable
    ```
+   This also requires **disabling** FileVault at this time.
 7. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP and ART are now disabled, and we are ready to install the script. **DO NOT RE-ENABLE SIP/ART AFTER USING THE SCRIPT**.
