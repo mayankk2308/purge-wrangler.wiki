@@ -18,6 +18,8 @@ Ensure that you have the right hardware and it is assembled correctly. Quick che
 - Ensure GPU is slotted perfectly into the PCIe slot.
 - Disconnect all Thunderbolt peripherals from your Mac (except displays if required, such as with Mac mini).
 
+> ⚠️ If you are planning to use an **NVIDIA GPU**, please note the [restrictions](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ#are-maxwell-or-newer-nvidia-gpus-supported-on-macos). Kepler GPUs may work with limited support.
+
 ## Step 2A: Disable System Integrity Protection
 Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
 1. Restart your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
