@@ -73,7 +73,7 @@ purge-wrangler
 
 ### Manual Setup
 You can also set up eGPU support without plugging in your eGPU. In this scenario, you will have to provide additional information.
-1. **Ti82 Support**: This is for old-generation Thunderbolt 3 devices only. One example is the **Razer Core V2**. To find out if you need this patch, connect your eGFX enclosure to macOS, go to **About This Mac > System Report... > Thunderbolt**, and check to see if the device reports as "Unsupported". If so, you need this patch. Otherwise not.
+1. **Ti82 Support**: This is for old-generation Thunderbolt 3 devices only. One example is the **Razer Core V1**. To find out if you need this patch, connect your eGFX enclosure to macOS, go to **About This Mac > System Report... > Thunderbolt**, and check to see if the device reports as "Unsupported". If so, you need this patch. Otherwise not.
    > ⚠️ **macOS Big Sur** currently does not support the Ti82 patch.
 2. **eGPU Vendor**: If you are using AMD GPUs, choose AMD. For NVIDIA, choose NVIDIA. Trivial.
 3. **Legacy AMD Support**: If you are using any GPU not listed in Apple's [eGPU support document](https://support.apple.com/en-us/HT208544), you need this.
