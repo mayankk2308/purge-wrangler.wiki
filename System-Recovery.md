@@ -35,10 +35,10 @@ chown -R root:wheel System/Library/Extensions/
 
 # Rebuild kernel caches - there are differences between macOS 10 & 11
 # If on macOS 11, use kmutil:
-kmutil install --update-all --force --volume-root /Volumes/Macintosh\ HD
+kmutil install --update-all --force --volume-root .
 
 # On macOS 10, use kextcache as follows:
-kextcache -i /Volumes/Macintosh\ HD
+kextcache -i .
 
 # Make sure you don't see any errors after kernel cache is rebuilt.
 
