@@ -85,6 +85,12 @@ If you do need wish to use the script further, or don't need it anymore, choose 
 
 If for some reason, you are unable to boot into your system, please refer to [this page](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery) to get up and running again.
 
+## Support
+If for some reason your setup does not work or you encounter bugs with the script, please refer to the [FAQ](https://github.com/mayankk2308/purge-wrangler/wiki/FAQ) first. If your issue is not addressed there:
+1. Generate logs from the script using **More Options > System Diagnosis & Logging**.
+2. Create a [new issue](https://github.com/mayankk2308/purge-wrangler/issues/new/choose).
+3. Fill in the bug report template and upload generated logs.
+
 ## Footnotes
 <sup>**F1**</sup>In rare cases, the installation command will fail because downloads via Github API, which the command uses, are limited per hour. To bypass this:
 1. Download the script from [releases](https://github.com/mayankk2308/purge-wrangler/releases).
