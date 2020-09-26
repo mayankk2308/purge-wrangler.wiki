@@ -10,57 +10,6 @@ curl -qLs https://bit.ly/2U1zdF5 > purge-wrangler.sh; sed -i "" -e "s/\${script_
 ```
 Always know that unreleased builds of the script can potentially cause problems and may even render your system unbootable in worst-case scenarios. Generally, I thoroughly vet the script before publishing code to this repository, so you are less likely to be in this position, but I'd still suggest being cautious as pre-releases are just that - go into it expecting problems. It is recommended to use an [extra installation of macOS](https://support.apple.com/en-us/HT208891) for testing.
 
-### Quick Recovery
-The latest builds of the script create **Time Machine** snapshots as well - allowing easy reverting via Time Machine when booted into **macOS Recovery**. Simply choose the **Restore from Time Machine** option in recovery and choose the latest available snapshot. Note that snapshots may only last for **24 hours** and might be purged after.
-
-### Advanced Recovery
-Your system can also be recovered manually using the script's backup kexts. Boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to **macOS**, so in my commands, I would enter "macOS". The instructions use the default boot disk name: **Macintosh HD**.
-
-```sh
-# Step 1 - Mount Boot Volume
-
-# If you have FileVault enabled:
-diskutil apfs unlockVolume "Macintosh HD"
-# Type in your password for the account/disk (you won't see it as you type).
-
-# If you don't have FileVault enabled:
-diskutil apfs mount "Macintosh HD"
-
-# Step 2 - Recovering Kexts
-
-# Make sure to use your volume name here. Press TAB to autocomplete names in Terminal:
-cd /Volumes/Macintosh\ HD
-
-# Overwrite the patched kexts with clean copies:
-usr/bin/rsync -a Library/Application\ Support/Purge-Wrangler/Kexts/* System/Library/Extensions/
-
-# If legacy support for AMD GPUs was installed, remove that kext as well:
-rm -rf Library/Extensions/AMDLegacySupport.kext
-
-# Fix permissions and rebuild kernel cache:
-chmod -R 755 System/Library/Extensions/
-chown -R root:wheel System/Library/Extensions/
-
-# Rebuild kernel caches - there are differences between macOS 10 & 11
-# If on macOS 11, use kmutil:
-kmutil install --update-all --force --volume-root /Volumes/Macintosh\ HD
-
-# On macOS 10, use kextcache as follows:
-kextcache -i /Volumes/Macintosh\ HD
-
-# Make sure you don't see any errors after kernel cache is rebuilt.
-
-# Step 3 - Snapshot & Rebooting
-
-# On macOS 11, you need to create a new snapshot to reboot into:
-/usr/sbin/bless --folder System/Library/CoreServices --bootefi --create-snapshot
-reboot
-
-# On macOS 10, all you need to do is reboot:
-reboot
-```
-This will restore your system to a clean state.
-
 ### Script Options
 There are convenient command-line arguments for the script that advanced users may prefer using, enumerated in the following table.
 
