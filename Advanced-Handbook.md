@@ -19,7 +19,7 @@ There are convenient command-line arguments for the script that advanced users m
 | Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. |
 | System Status | `-s` | Shows the current status of some of the components of the system and any modifications made using the script. |
 
-Running without arguments launches the menu. Newer versions of the script have removed the recovery mechanism. Please refer to the [recovery process](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#recovery) stated in the [Beginner's Guide](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide).
+Running without arguments launches the menu. Newer versions of the script have removed the recovery mechanism. Please refer to the [recovery process](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery).
 
 ### Reporting Problems
 Use the [Issues](https://github.com/mayankk2308/purge-wrangler/issues) section on the repository to report any problems with the script. Please follow the templates for bug reports and feature requests. Try not to open duplicate issues.
