@@ -1,6 +1,7 @@
 **PurgeWrangler** includes various recovery mechanisms detailed in this document.
 
-## Quick Recovery (v6.3.0+)
+## Quick Recovery
+Quickly recover using an APFS snapshot, available with script version **6.3.0** or newer:
 1. Boot while pressing **⌘R** into recovery mode.
 2. Log in and choose **"Restore From Time Machine"**.
 3. Choose the most recent system snapshot to restore and proceed.
