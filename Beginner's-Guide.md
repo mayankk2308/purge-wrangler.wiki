@@ -80,10 +80,9 @@ You can also set up eGPU support without plugging in your eGPU. In this scenario
    > ⚠️ **macOS Mojave** and later do not have web drivers available.
 
 
-## Uninstallation
+## Uninstallation & Recovery
 If you do need wish to use the script further, or don't need it anymore, choose the **Uninstall** option from the menu. This will clear out any system modifications and restore any modified kernel extensions to a clean state.
 
-## System Recovery
 If for some reason, you are unable to boot into your system, please refer to [this page](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery) to get up and running again.
 
 ## Footnotes
