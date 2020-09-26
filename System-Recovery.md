@@ -1,11 +1,11 @@
 **PurgeWrangler** includes various recovery mechanisms detailed in this document.
 
-### Quick Recovery (v6.3.0+)
+## Quick Recovery (v6.3.0+)
 1. Boot while pressing **⌘R** into recovery mode.
 2. Log in and choose **"Restore From Time Machine"**.
 3. Choose the most recent system snapshot to restore and proceed.
 
-### Manual Recovery
+## Manual Recovery
 Your system can also be recovered manually using the script's backup kexts. Boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to **macOS**, so in my commands, I would enter "macOS". The instructions use the default boot disk name: **Macintosh HD**. On macOS 11, some procedures differ. Note the comments before executing a command.
 
 ```sh
@@ -52,3 +52,11 @@ reboot
 reboot
 ```
 This will restore your system to a clean state.
+
+## Fallback
+If all recovery mechanisms fail to work:
+1. Boot while pressing **⌘R** into recovery mode.
+2. Log in and choose **"Reinstall macOS"**.
+3. Proceed with installation.
+
+No data will be lost and your system will be accessible again.
