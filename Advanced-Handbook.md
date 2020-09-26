@@ -8,7 +8,7 @@ If you are an advanced user willing to test the newest unreleased versions of **
 ```bash
 curl -qLs https://bit.ly/2U1zdF5 > purge-wrangler.sh; sed -i "" -e "s/\${script_ver}/master/g" purge-wrangler.sh; sh purge-wrangler.sh; rm purge-wrangler.sh
 ```
-Always know that unreleased builds of the script can potentially cause problems and may even render your system unbootable in worst-case scenarios. Generally, I thoroughly vet the script before publishing code to this repository, so you are less likely to be in this position, but I'd still suggest being cautious as pre-releases are just that - go into it expecting problems. It is recommended to use an [extra installation of macOS](https://support.apple.com/en-us/HT208891) for testing.
+Always know that unreleased builds of the script can potentially cause problems and may even render your system unbootable in worst-case scenarios. Generally, I thoroughly vet the script before publishing code to this repository, so you are less likely to be in this position, but I'd still suggest being cautious as pre-releases are just that - go into it expecting problems. It is recommended to use an [extra installation of macOS](https://support.apple.com/en-us/HT208891) for testing. In case you do get stuck, refer to [System Recovery](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery).
 
 ### Script Options
 There are convenient command-line arguments for the script that advanced users may prefer using, enumerated in the following table.
