@@ -7,7 +7,7 @@ Quickly recover using an APFS snapshot, available with script version **6.3.0** 
 3. Choose the most recent system snapshot to restore and proceed.
 
 ## Manual Recovery
-Your system can also be recovered manually using the script's backup kexts. Boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to **macOS**, so in my commands, I would enter "macOS". The instructions use the default boot disk name: **Macintosh HD**. On macOS 11, some procedures differ. Note the comments before executing a command.
+Your system can also be recovered manually using the script's backup kexts. Boot while pressing **⌘R** into recovery mode. Login as needed, then launch **Terminal** via the Utilities menu. Before moving forward, you need to know the name of your boot volume. By default, this is usually **Macintosh HD**. In my case, for example, I have it renamed to **macOS**, so in my commands, I would enter "macOS". The instructions use the default boot disk name: **Macintosh HD**. On macOS 11, some procedures differ. Note the comments before executing a command. If you are not comfortable executing these commands, please use the [fallback mechanism](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery#Fallback).
 
 ```sh
 # Step 1 - Mount Boot Volume
