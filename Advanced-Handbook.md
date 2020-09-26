@@ -51,6 +51,7 @@ kextcache -i /Volumes/Macintosh\ HD
 # Make sure you don't see any errors after kernel cache is rebuilt.
 
 # Step 3 - Snapshot & Rebooting
+
 # On macOS 11, you need to create a new snapshot to reboot into:
 /usr/sbin/bless --folder System/Library/CoreServices --bootefi --create-snapshot
 reboot
