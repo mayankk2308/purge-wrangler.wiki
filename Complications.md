@@ -14,7 +14,7 @@ Support for Nvidia GPUs varies based on a number of factors. The following table
 | **Turing** | RTX 20xx | Not supported. |
 | **Ampere** | RTX 30xx | Not supported. |
 
-**Partial support** indicates that GPUs may not always work as expected - such as some video outputs not functioning appropriately.
+**Partial support** indicates that GPUs may not always work as expected - such as some video outputs not functioning appropriately. Additionally, **Maxwell** and newer NVIDIA GPUs require drivers that are unavailable on macOS by default. Thus compatibility depends on driver availability.
 
 ## Mac Configurations
 Depending on your Mac, you may encounter different types of issues.
