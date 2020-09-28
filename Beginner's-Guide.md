@@ -66,7 +66,7 @@ With **PurgeWrangler** ready to go, we can begin patching. Before moving forward
 The script will now execute. You will see something like this happen:
 ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/setup-egpu.gif)
 
-Once the script completes installing patches, you will have the option to reboot the system. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **N**. Otherwise press **Y** to reboot and apply patches. If the system crashes during patch, see footnote **F2**.
+Once the script completes installing patches, it will attempt to reboot with a countdown. Rebooting is required for the patches to take effect. If you are working on something critical and do not wish to reboot now, press **ESC** to abort the reboot.
 
 To use the script again, you can simply type the following in Terminal:
 ```
