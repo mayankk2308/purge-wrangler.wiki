@@ -13,6 +13,7 @@ The following instructions use the default boot disk name: **Macintosh HD**. On 
 
 ```sh
 # Step 1 - Mount Boot Volume
+# For mounting, make sure to use your boot volume name or identifier.
 
 # If you have FileVault enabled:
 diskutil apfs unlockVolume "Macintosh HD"
