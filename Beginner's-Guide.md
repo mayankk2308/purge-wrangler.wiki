@@ -2,8 +2,6 @@ This document is the official script guide and guarantees accuracy. There are ma
 
 Before moving forward, I suggest **opening up this guide on a phone or tablet** as the steps will require rebooting your Mac as you go along.
 
-> ⚠️ **macOS Big Sur (11.0)** is currently not supported. Please wait for script **v6.3.0**. To test early support, see the [Advanced Handbook](https://github.com/mayankk2308/purge-wrangler/wiki/Advanced-Handbook). Testing is only encouraged for advanced users with technical background and familiarity with system components in macOS. 
-
 ## Disclaimer
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
 
@@ -33,7 +31,7 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil authenticated-root disable
    ```
-   > ⚠️ As of macOS 11 Beta 1, **FileVault** must be disabled to change ART preferences.
+   > ⚠️ **FileVault** might also need to be disabled to change ART preferences.
 7. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP and ART are now disabled, and we are ready to install the script. **DO NOT RE-ENABLE SIP/ART AFTER USING THE SCRIPT**.
