@@ -6,8 +6,9 @@ Before moving forward, I suggest **opening up this guide on a phone or tablet** 
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
 
 ## Preparations
-A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches.
+A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches. You need to have **macOS 10.13.4** or newer.
 
+> ⚠️ On **macOS 11**, using this script might prevent delta system software updates. Combo/full replacement updates may be required.
 > ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported. However, Macs that natively supported **macOS Catalina** could possibly work.
 
 ## Step 1: Hardware
@@ -100,4 +101,3 @@ In rare cases, the installation command will fail because downloads via Github A
 3. Drag the downloaded script file into Terminal. Your Terminal window will look similar to this:
    ![](https://github.com/mayankk2308/purge-wrangler/blob/master/resources/altern-install.png)
 4. Press **Enter** to execute and enter your **administrator password**.
-
