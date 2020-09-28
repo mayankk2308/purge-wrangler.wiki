@@ -1,4 +1,23 @@
-Different hardware configurations lead to different complications. The following hardware chart provides a complete overview of Mac system configurations and their expected compatibility. Be sure to look over your specific configuration to ensure there aren't any significant problems. If you are having trouble with terminology, first check out the nifty [glossary](./Glossary).
+Different hardware configurations lead to different complications. The following hardware charts provide a complete overview of Mac system configurations and their expected compatibility. Be sure to look over your specific configuration to ensure there aren't any significant problems. If you are having trouble with terminology, first check out the nifty [glossary](./Glossary).
+
+## AMD eGPUs
+It is recommended to use one of the AMD GPUs listed on Apple's [support document](https://support.apple.com/en-us/HT208544). Some older AMD GPUs such as the **R9 Fury** may work, but compatibility is not guaranteed.
+
+## NVIDIA eGPUs
+Support for Nvidia GPUs varies based on a number of factors. The following table lists compatibility based on NVIDIA's GPU architectures:
+| NVIDIA Architecture | GPU Series | Compatibility |
+| :-----------------: | :--------: | :------------ |
+| **Fermi** | GTX 6xx | macOS **10.13.4-10.14.6**, with partial support on **10.15+**. |
+| **Kepler** | GTX 7xx | macOS **10.13.4-10.14.6**, with partial support on **10.15+**. |
+| **Maxwell** | GTX 9xx, 750 Ti | macOS **10.13.4-10.13.6** only. |
+| **Pascal** | GTX 10xx | macOS **10.13.4-10.13.6** only. |
+| **Turing** | RTX 20xx | Not supported. |
+| **Ampere** | RTX 30xx | Not supported. |
+
+**Partial support** indicates that GPUs may not always work as expected - such as some video outputs not functioning appropriately.
+
+## Mac Configurations
+Depending on your Mac, you may encounter different types of issues.
 
 | Integrated GPU | Discrete GPU | External GPU | Dependency | Complications |
 | :------------: | :----------: | :----------: | :--------: | :------------ |
