@@ -19,7 +19,7 @@ diskutil apfs unlockVolume "Macintosh HD"
 # Type in your password for the account/disk (you won't see it as you type).
 
 # If you don't have FileVault enabled:
-diskutil apfs mount "Macintosh HD"
+diskutil mount "Macintosh HD"
 
 # Step 2 - Recovering Kexts
 
