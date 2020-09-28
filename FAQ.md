@@ -1,5 +1,8 @@
 These are some of the most frequently asked questions regarding this script and eGPU support in general. Of course, the list is not exhaustive, so always search for more information via other resources for questions not listed here.
 
+### Script says macOS 10.13.4 or later required even when I'm on macOS 11.
+[Reinstall](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#step-3-installing-purgewrangler) the latest version of the script from Github.
+
 ### My mac crashes on plugging in the eGPU when the script tells me to. What to do?
 This is known to happen with Navi GPUs (#44). Don't plug the eGPU in. Instead press ESCAPE and answer the questions as required.
 
