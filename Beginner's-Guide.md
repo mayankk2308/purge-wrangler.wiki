@@ -9,6 +9,7 @@ This script moves core system files associated with macOS. While any of the pote
 A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches. You need to have **macOS 10.13.4** or newer.
 
 > ⚠️ On **macOS 11**, using this script might prevent delta system software updates. Combo/full replacement updates may be required.
+>
 > ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported. However, Macs that natively supported **macOS Catalina** could possibly work.
 
 ## Step 1: Hardware
