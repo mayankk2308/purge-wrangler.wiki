@@ -1,5 +1,8 @@
 These are some of the most frequently asked questions regarding this script and eGPU support in general. Of course, the list is not exhaustive, so always search for more information via other resources for questions not listed here.
 
+### System is **read-only** and PurgeWrangler unable to proceed on macOS 11.
+Go to System Preferences > Startup Disk and select your macOS 11 boot volume. Then restart. The script should then be able to retrieve the boot volume correctly.
+
 ### Script says macOS 10.13.4 or later required even when I'm on macOS 11.
 [Reinstall](https://github.com/mayankk2308/purge-wrangler/wiki/Beginner's-Guide#step-3-installing-purgewrangler) the latest version of the script from Github.
 
