@@ -13,7 +13,7 @@ This is known to happen with Navi GPUs (#44). Don't plug the eGPU in. Instead pr
 See installation notes. If you are running **macOS 10.15.1 or later**, use script version **v6.1.0** or newer.
 
 ### Why did the script fail to detect my enclosure?
-Assuming hardware is appropriately configured and not defective, the only case when the script fails to detect eGPU configurations is when the enclosure has a Ti82 controller, which macOS does not support by default. Hence detection fails. In other scenarios, sometimes your Mac might simply not detect the GPU device inside your enclosure. The best remedy to that is to re-assemble your enclosure. You can proceed with manual setup if needed.
+Assuming hardware is appropriately configured and not defective, the only case when the script fails to detect eGPU configurations is when the enclosure has a Ti82 controller, which macOS does not support by default. Hence detection fails. In other scenarios, sometimes your Mac might simply not detect the GPU device inside your enclosure. The best remedy to that is to re-assemble your enclosure. You can proceed with manual setup if needed. The GPU device NEEDS to be detected for anything to work. That aspect is not under this script's control - macOS needs to detect the hardware irrespectively.
 
 ### Can I enable System Integrity Protection after running the patch?
 No. Patched systems may become unbootable if you do so. Keep SIP disabled at all times your system is patched state.
