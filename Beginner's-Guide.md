@@ -8,7 +8,7 @@ This script moves core system files associated with macOS. While any of the pote
 ## Preparations
 A system backup is always recommended before using patches on macOS. I suggest using [Time Machine](https://support.apple.com/en-us/HT201250). An internet connection is required for downloading some patches. You need to have **macOS 10.13.4** or newer.
 
-> ⚠️ On **macOS 11**, using this script might prevent delta system software updates. Combo/full replacement updates may be required.
+> ⚠️ On **macOS 11**, using this script might prevent delta system software updates. Combo/full replacement updates may be required. **FileVault** must also be disabled.
 >
 > ⚠️ Legacy Macs running unsupported macOS versions via **dosdude** patches are not supported. However, Macs that natively supported **macOS Catalina** could possibly work.
 
@@ -21,8 +21,9 @@ Ensure that you have the right hardware and it is assembled correctly. Quick che
 > ⚠️ If you are planning to use an **NVIDIA GPU**, please note the [restrictions](https://github.com/mayankk2308/purge-wrangler/wiki/Complications#nvidia-egpus). Kepler GPUs may work with limited support.
 
 ## Step 2A: Disable System Integrity Protection
-Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. To do this:
-1. Restart your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
+Before doing anything with the script, we need to prepare your Mac for system modifications and patches. For this, we need to disable [System Integrity Protection](./Glossary), commonly known as SIP. However, if you are running **macOS 11**, you must also disable **FileVault** before continuing:
+1. Disable **FileVault** if you are running **macOS 11**, not required for **macOS 10**.
+2. Restart your Mac while pressing **⌘R** until you see the **Apple logo and boot progress bar**. This will boot you into **macOS Recovery**.
 3. For **macOS Catalina or newer**, you may have to login using your credentials before moving forward.
 4. Once you are in, go to **Utilities > Terminal** from the menu bar.
 5. Type in the following command in **Terminal**:
@@ -33,7 +34,7 @@ Before doing anything with the script, we need to prepare your Mac for system mo
    ```bash
    csrutil authenticated-root disable
    ```
-   > ⚠️ **FileVault** might also need to be disabled to change ART preferences.
+   > ⚠️ **FileVault** needs to be disabled to change ART preferences.
 7. If you have a [Mac with the **T2** chip](https://support.apple.com/HT208862), skip to [Step 2B](./Beginner's-Guide#step-1b-disabling-secure-boot). Otherwise reboot the system normally.
 
 SIP and ART are now disabled, and we are ready to install the script. **DO NOT RE-ENABLE SIP/ART AFTER USING THE SCRIPT**.
