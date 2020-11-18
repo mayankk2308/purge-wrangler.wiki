@@ -2,8 +2,6 @@ This document is the official script guide and guarantees accuracy. There are ma
 
 Before moving forward, I suggest **opening up this guide on a phone or tablet** as the steps will require rebooting your Mac as you go along.
 
-> 🔴 macOS 11.1 may not be supported. Please hold off until I test it further. 
-
 ## Disclaimer
 This script moves core system files associated with macOS. While any of the potential issues with its application are recoverable, please use this script at your discretion. I will not be liable for any damages to your system. By using this script, you adhere to its [license terms](https://github.com/mayankk2308/purge-wrangler/wiki/License).
 
