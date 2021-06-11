@@ -1,3 +1,5 @@
+## [Kryptonite](https://github.com/mayankk2308/kryptonite) is now available. This supersedes **PurgeWrangler**. Please use [Kryptonite](https://github.com/mayankk2308/kryptonite) going forward.
+
 This document is the official script guide and guarantees accuracy. There are many articles and video tutorials in many languages across the web and **many are not accurate or outdated**. This document will guide you through the entire eGPU setup process. If you started by clicking the **Clone or download** button on the main page, then you've already started wrong. This guide aims to go through the majority of the steps required for setting up the system correctly.
 
 Before moving forward, I suggest **opening up this guide on a phone or tablet** as the steps will require rebooting your Mac as you go along.
