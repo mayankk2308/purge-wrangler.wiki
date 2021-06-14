@@ -1,4 +1,4 @@
-## [Kryptonite](https://github.com/mayankk2308/kryptonite) is now available. This supersedes **PurgeWrangler**. Please use [Kryptonite](https://github.com/mayankk2308/kryptonite) going forward.
+## [Kryptonite](https://github.com/mayankk2308/kryptonite) is now available. This supersedes **PurgeWrangler**. Please use [Kryptonite](https://github.com/mayankk2308/kryptonite) going forward. PurgeWrangler will only be maintained for bug fixes. Any feature work will be focused on Kryptonite.
 
 This document is the official script guide and guarantees accuracy. There are many articles and video tutorials in many languages across the web and **many are not accurate or outdated**. This document will guide you through the entire eGPU setup process. If you started by clicking the **Clone or download** button on the main page, then you've already started wrong. This guide aims to go through the majority of the steps required for setting up the system correctly.
 
