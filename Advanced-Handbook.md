@@ -16,7 +16,7 @@ There are convenient command-line arguments for the script that advanced users m
 | Menu | Argument | Description |
 | :------: | :--: | :---------- |
 | Setup eGPU | `-a` | Automatically set up eGPU based on your system configuration and external GPU. |
-| Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. |
+| Uninstall | `-u` | Uninstalls **any** system modifications made by the script in-place. Does not remove the script itself. |
 | System Status | `-s` | Shows the current status of some of the components of the system and any modifications made using the script. |
 
 Running without arguments launches the menu. Newer versions of the script have removed the recovery mechanism. Please refer to the [recovery process](https://github.com/mayankk2308/purge-wrangler/wiki/System-Recovery).
